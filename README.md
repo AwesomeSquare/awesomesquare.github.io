@@ -1,32 +1,30 @@
-# AwesomeSquare 공식 웹사이트 V.00
+# AwesomeSquare 공식 홈페이지 V.01
+2026.12.29 / Type C – Square Nexus CI 적용본
 
-정적 HTML/CSS 사이트. 별도 서버, 데이터베이스, 패키지 설치 없이 GitHub Pages에 배포 가능합니다.
+## 적용 내용
+- 확정 CI 문서 AwesomeSquare_CI_Design_Review_V.03.pdf 4페이지의 Type C 심벌 및 영문 워드마크 벡터 원본을 추출. 형태·색상 유지, 홈페이지용 가로 조합의 간격 및 크기 조정.
+- 밝은 배경: 네이비 #122538, 골드 #B76508. 어두운 배경: 흰색 및 밝은 골드 #F4A221. 로고, 헤더·푸터, 브라우저 아이콘 및 모바일 터치 아이콘 적용.
+- Sunrise Finder 한국어 홍보 그래픽, 실제 앱 화면 기반 이미지 2장 반영. 실내 촬영 AR 화면은 공개용 사이트에 미포함. 앱 전용 아이콘과 출시 준비 상태 유지.
+- 기존 개인정보처리방침·약관·웹사이트 개인정보 안내의 본문, app-ads.txt 및 robots.txt 유지.
+- CNAME: awesomesquare.co.kr (기존 설정값), .nojekyll 포함. 기존 GitHub Pages/DNS/HTTPS 설정 변경 불필요.
 
-## 배포
+## GitHub 업데이트 방법 (기존 사이트)
+1. ZIP 파일을 압축 해제한다.
+2. https://github.com/AwesomeSquare/awesomesquare.github.io 접속 → Code 탭 → Add file → Upload files.
+3. 압축 해제된 폴더 **안의 파일들**을 저장소 루트에 업로드한다. ZIP 자체나 상위 폴더를 업로드하지 않는다.
+4. 기존 파일을 덮어쓰고 Commit changes (예: Update website V.01 - Type C CI).
+5. CNAME이 awesomesquare.co.kr인지, .nojekyll이 기존 저장소에 남아 있는지 확인한다. 이미 있는 경우 삭제하지 않는다.
+6. GitHub Pages 배포 완료 후 https://awesomesquare.co.kr/ 에서 확인. 필요하면 Ctrl+F5로 새로고침한다.
+7. /sunrise-finder.html, /privacy.html, /terms.html, /website-privacy.html, /app-ads.txt도 확인한다.
 
-1. GitHub에 AwesomeSquare 운영 계정으로 로그인합니다.
-2. 계정 이름이 실제로 AwesomeSquare인지 확인합니다. 이미 해당 사이트 저장소가 있으면 덮어쓰지 않고 기존 파일을 확인합니다.
-3. 사용자 사이트용 Public 저장소를 `<실제 GitHub 사용자명>.github.io` 이름으로 만듭니다.
-4. 이 폴더 **내부 파일 전체**를 저장소 루트(main)에 업로드 및 커밋합니다. 폴더 자체나 ZIP 파일을 업로드하면 안 됩니다. `.nojekyll` 포함.
-5. Settings → Pages → Source: Deploy from a branch → main → /(root) → Save.
-6. 생성된 HTTPS 주소에서 홈페이지, 앱 소개, 개인정보처리방침, 이용 안내 및 app-ads.txt가 로그인 없이 열리는지 확인합니다.
-7. Play Console 개발자 웹사이트에는 사이트 루트 URL을, 앱 개인정보처리방침 필드에는 /privacy.html URL을 입력합니다.
-8. AdMob에서 발급받은 정확한 app-ads.txt 행과 루트 경로의 파일 내용이 일치하는지 확인합니다. 앱 스토어 등록정보의 개발자 웹사이트가 사이트 루트와 일치해야 검색할 수 있습니다.
+## 배포 주의
+- V.00 로컬 소스 기준 갱신본. 기존 저장소에 V.00 이후 별도 수정사항이 있다면 덮어쓰기 전에 비교한다.
+- 기존 도메인·DNS·HTTPS 설정을 초기화하거나 변경하지 않는다.
+- Play Console 개발자 웹사이트 URL 및 앱 개인정보처리방침 URL은 그대로 유지한다.
+- 앱 설치본, 서명 AAB, 광고 설정 및 개발자 계정을 변경하지 않는다.
+- 실제 홈페이지 배포는 사용자가 GitHub에서 진행한다.
+- CI 디자인 선정과 상표권 검토 완료는 별개이다.
 
-## URL 구조
-
-- / — 공식 홈페이지
-- /sunrise-finder.html — 앱 소개
-- /privacy.html — Sunrise Finder 개인정보처리방침
-- /terms.html — Sunrise Finder 이용 안내·약관
-- /website-privacy.html — 웹사이트 개인정보 안내
-- /app-ads.txt — Google AdMob 판매자 인증 파일
-- /robots.txt — 크롤러 접근 허용
-
-## 검토 사항
-
-- V.00.13 실제 Android 소스와 기존 스토어 이미지 기반.
-- 앱 현재 미출시. 배포 후 실제 출시 상태와 Google Play 링크를 업데이트.
-- 앱 내 웹 정책 URL 연결 및 최종 SDK/광고 동의/데이터 보안 신고 검토 필요.
-- 공개 개인정보 문구는 앱 실제 배포 구성, 출시 국가, 운영자의 법적 의무(국외 처리, 보유기간 등) 및 이메일 문의 운영 방식에 맞게 승인·보완.
-- 맞춤 도메인 연결은 별도 단계. DNS와 CNAME은 아직 변경하지 않음.
+## 변경 이력
+- V.00: 정적 사이트 초판.
+- V.01: Type C CI, favicon, 앱 홍보 자료, 반응형 헤더 및 기존 도메인 파일 반영.
