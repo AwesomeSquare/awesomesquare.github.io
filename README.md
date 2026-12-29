@@ -28,3 +28,9 @@
 ## 변경 이력
 - V.00: 정적 사이트 초판.
 - V.01: Type C CI, favicon, 앱 홍보 자료, 반응형 헤더 및 기존 도메인 파일 반영.
+
+
+## V.03 (2026-12-29)
+- DriveCost 출시 준비 중 소개 카드 및 drivecost.html 추가.
+- 기존 Sunrise Finder 페이지, 개인정보처리방침, CNAME, app-ads.txt 원본 유지.
+- DriveCost 실제 앱 이미지 및 전용 개인정보처리방침은 소스 검증 후 추가 예정.
